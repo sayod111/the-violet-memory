@@ -1,0 +1,167 @@
+<a name="top"></a>
+
+<p align="center" dir="ltr"><samp>SAYOD 111 PUBLISHING &nbsp; ✦ &nbsp; PROJECT 002</samp> &nbsp; · &nbsp; <a href="ARABIC.md"><strong>الدليل الكامل بالعربية</strong></a></p>
+
+<h1 align="center" dir="ltr">The Violet Memory</h1>
+
+<p align="center" dir="ltr"><em>Where Distance Ends</em></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><strong>▶ Play in English</strong></a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play"><strong>العب بالعربية ◀</strong></a></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="Laven and the Unknown Traveler on the shore under a violet sky"></a></p>
+
+<p align="center" dir="ltr"><strong>12 worlds &nbsp; · &nbsp; 36 stages &nbsp; · &nbsp; 12 guardians &nbsp; · &nbsp; 108 discoveries &nbsp; · &nbsp; 168 objectives</strong></p>
+
+<p align="center" dir="ltr">Play the free P25 browser edition in Arabic or English. No installation required.</p>
+
+<p align="center" dir="ltr"><a href="#story">Story</a> &nbsp; · &nbsp; <a href="#worlds">12 worlds</a> &nbsp; · &nbsp; <a href="#modes">Ways to play</a> &nbsp; · &nbsp; <a href="#arcade">Arcade films</a> &nbsp; · &nbsp; <a href="#garden">Garden of Lilies</a> &nbsp; · &nbsp; <a href="#controls">Controls</a> &nbsp; · &nbsp; <a href="#saves">Saves</a></p>
+
+<a name="story"></a>
+
+<h2 dir="ltr">Story</h2>
+
+<p dir="ltr"><strong>Who lit the lamp on the far bank?</strong></p>
+
+<p dir="ltr">You did. You left it there as the Unknown Traveler, who never speaks. Follow his six trails, then return as Princess Laven. Your lamp now lights her way. A single flower opens across the water in answer to her pulse.</p>
+
+<p dir="ltr">The Matrix is erasing memories. In each stage, pick a sprig of lavender and press <kbd>A</kbd> near the Traveler to send its scent across the gap. Follow the answering light to a violet heart. The route changes with every stage.</p>
+
+<p dir="ltr"><strong>Your first crossing.</strong> Choose Adventure and press <kbd>Enter</kbd> to open the atlas. Press it again to begin. Try Story first. Two green petals show where you will land. Hold <kbd>Z</kbd> for a high jump, tap it again in the air and hold <kbd>S</kbd> as you fall to slow your descent.</p>
+
+<a name="worlds"></a>
+
+<h2 dir="ltr">12 worlds</h2>
+
+<p dir="ltr">Look closely at what carries you across each world. In the archive, open books become stepping stones. In the terraces, sunflowers form a staircase. Select a scene to enlarge it.</p>
+
+<table dir="ltr">
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-01.webp"><img src="gallery/world-01.webp" width="100%" alt="A waterwheel turns beyond the flowering bank."></a><br><strong>01 &nbsp;·&nbsp; Lavender Grove</strong><br><sub>A waterwheel turns beyond the flowering bank.</sub></td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-02.webp"><img src="gallery/world-02.webp" width="100%" alt="Climb past clock faces and a wind-up duck."></a><br><strong>02 &nbsp;·&nbsp; Clockwork Toywoods</strong><br><sub>Climb past clock faces and a wind-up duck.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-03.webp"><img src="gallery/world-03.webp" width="100%" alt="Bubbles rise between columns of coral."></a><br><strong>03 &nbsp;·&nbsp; Amethyst Waters</strong><br><sub>Bubbles rise between columns of coral.</sub></td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-04.webp"><img src="gallery/world-04.webp" width="100%" alt="Lanterns hang over the wooden piers."></a><br><strong>04 &nbsp;·&nbsp; Haven of Souls</strong><br><sub>Lanterns hang over the wooden piers.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-05.webp"><img src="gallery/world-05.webp" width="100%" alt="A bell hangs in the rain beneath a crescent moon."></a><br><strong>05 &nbsp;·&nbsp; Rainwood Sanctuary</strong><br><sub>A bell hangs in the rain beneath a crescent moon.</sub></td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-06.webp"><img src="gallery/world-06.webp" width="100%" alt="Open books make a path through the shelves."></a><br><strong>06 &nbsp;·&nbsp; Archive of Memories</strong><br><sub>Open books make a path through the shelves.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-07.webp"><img src="gallery/world-07.webp" width="100%" alt="A hive sways above the fruit trees."></a><br><strong>07 &nbsp;·&nbsp; Orchard of Life</strong><br><sub>A hive sways above the fruit trees.</sub></td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-08.webp"><img src="gallery/world-08.webp" width="100%" alt="Sunflowers form a stairway above the river."></a><br><strong>08 &nbsp;·&nbsp; Sunveil Terraces</strong><br><sub>Sunflowers form a stairway above the river.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-09.webp"><img src="gallery/world-09.webp" width="100%" alt="Violet crystals catch the light in a hollow cavern."></a><br><strong>09 &nbsp;·&nbsp; Amethyst Depths</strong><br><sub>Violet crystals catch the light in a hollow cavern.</sub></td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-10.webp"><img src="gallery/world-10.webp" width="100%" alt="Paper dancers appear between red curtains."></a><br><strong>10 &nbsp;·&nbsp; Theatre of Illusions</strong><br><sub>Paper dancers appear between red curtains.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-11.webp"><img src="gallery/world-11.webp" width="100%" alt="A small solar system hangs above the walkway."></a><br><strong>11 &nbsp;·&nbsp; Violet Eternity</strong><br><sub>A small solar system hangs above the walkway.</sub></td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/world-12.webp"><img src="gallery/world-12.webp" width="100%" alt="A neon skyline surrounds a ring of light."></a><br><strong>12 &nbsp;·&nbsp; The Matrix Citadel</strong><br><sub>A neon skyline surrounds a ring of light.</sub></td>
+</tr>
+</table>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory#worlds">Explore the interactive atlas</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play">Open the game</a></p>
+
+<a name="modes"></a>
+
+<h2 dir="ltr">Ways to play</h2>
+
+<p dir="ltr">All six routes below are available from the <strong>P25</strong> title screen.</p>
+
+<table dir="ltr">
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/run-en.webp"><img src="gallery/run-en.webp" width="100%" alt="Laven above a gate in a violet cavern."></a><br><strong>Arcade</strong><br>Pick a stage from the title menu, or press <kbd>V</kbd> on the atlas. Use the arrows to choose a stage, <kbd>T</kbd> to toggle the timer and <kbd>Enter</kbd> to begin.</td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/arena-en.webp"><img src="gallery/arena-en.webp" width="100%" alt="Laven faces a hovering guardian in the rain."></a><br><strong>Grand Arena</strong><br>Practise one duel or take on all twelve guardians in a row. Press <kbd>A</kbd> on the arena card to fight with the Traveler’s staff.</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/port-en.webp"><img src="gallery/port-en.webp" width="100%" alt="A flight over the bridges of a trading island."></a><br><strong>Sky Port</strong><br>Press <kbd>S</kbd> at the title. Deliver four shipments on your first flight without a timer. Press <kbd>Z</kbd> for guidance once per delivery.</td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/tundra-en.webp"><img src="gallery/tundra-en.webp" width="100%" alt="The Traveler leaps between two lanterns."></a><br><strong>Forest Survival</strong><br>Travel alone with the staff. Protect two lamps or ring the three storm bells. Press <kbd>X</kbd> before setting out to change the forest layout.</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/woods-en.webp"><img src="gallery/woods-en.webp" width="100%" alt="Laven and a winged light above a waterfall."></a><br><strong>Violet Woods</strong><br>Gather three lights and reach the gate. Crouch into the wind and wake the fireflies with a pulse. Forest discoveries have their own record.</td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/chronicle-en.webp"><img src="gallery/chronicle-en.webp" width="100%" alt="The Traveler glides across the treetops at sunset."></a><br><strong>The Traveler</strong><br>Walk six trails from the other side of the story. Hold <kbd>↑</kbd> as you fall to glide. Press <kbd>S</kbd> to swing the staff.</td>
+</tr>
+</table>
+
+<p dir="ltr"><strong>Lantern Relay.</strong> Select an unlocked stage on the atlas and press <kbd>L</kbd>, then <kbd>Enter</kbd>. Light lanterns 111, 222 and 333 and reach the gate before the target time for gold. Each slot keeps a best time for every stage and difficulty.</p>
+
+<p dir="ltr"><strong>Restoration and Star Port.</strong> On the atlas, <kbd>X</kbd> opens restoration projects and <kbd>B</kbd> opens Star Port. This trading simulation is separate from Sky Port’s cargo flights. Compare plans with <kbd>A</kbd>, inspect risk with <kbd>V</kbd> and read statements with <kbd>X</kbd>. All balances are fictional. You can finish the story without spending in-game currency.</p>
+
+<a name="arcade"></a>
+
+<h2 dir="ltr">Arcade films</h2>
+
+<p dir="ltr">Watch two recorded runs from <strong>P26</strong>. Select a scene below to open its film, then use the timeline to jump to a moment. The play links on this page launch <strong>P25</strong>.</p>
+
+<table dir="ltr">
+<tr>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory#zwei"><img src="gallery/zwei-en.webp" width="100%" alt="Carry a unit across the islands and transform at a beacon."><br><strong>▶ Capital Zwei</strong></a> &nbsp; <samp>0:24</samp><br><sub>Airlift · Transform · Capture · Counterattack</sub></td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory#until-dawn"><img src="gallery/forest-en.webp" width="100%" alt="Two companions cross the wolf pack’s territory in the rain."><br><strong>▶ Until Dawn</strong></a> &nbsp; <samp>0:26</samp><br><sub>Shelter · Riverbank · Thunder · First light</sub></td>
+</tr>
+</table>
+
+<p dir="ltr"><strong>Capital Zwei.</strong> Fly a Keeper over the water and drop it in a gold ring. Fold your wings, land as a mech and defend the beacon together. Hold two beacons for 20 seconds in First Flight, or three for 32 seconds in Amethyst Pass.</p>
+
+<p dir="ltr">Choose one fictional currency per battle, BHD or USD. Each base earns income. Build reinforcements, repair damaged units or reserve enough to order a convoy. It brings four supplies at a time across five deliveries. The ledger records your spending. No real money changes hands.</p>
+
+<p dir="ltr"><strong>Until Dawn.</strong> A wolf crouches on the riverbank. A second slips between the roots. Switch from Laven’s flower pulse to the Traveler’s staff as the pack closes in. Rain and fog make the wolves harder to spot. Watch for the amethyst above a shelter and bring both companions inside to recover.</p>
+
+<p dir="ltr">Keep both companions warm until sunrise, light all seven lanterns in a single night or follow the river into an endless expedition.</p>
+
+<a name="garden"></a>
+
+<h2 dir="ltr">Garden of Lilies</h2>
+
+<p dir="ltr">Lily can grow a bridge where the path ends. As Laven, send a pulse beside her and jump across the petals. She can restore one heart per visit to each pool. Look for a dewdrop in all three. The garden keeps its own record, independent of the 168 campaign goals.</p>
+
+<table dir="ltr">
+<tr>
+<td width="33%" valign="top" align="center" dir="ltr"><a href="gallery/lilies-bridge.webp"><img src="gallery/lilies-bridge.webp" width="100%" alt="A lily bridge opens across the pink pond."></a><br><strong>Morning Dew</strong></td>
+<td width="33%" valign="top" align="center" dir="ltr"><a href="gallery/lilies-rain.webp"><img src="gallery/lilies-rain.webp" width="100%" alt="A waterwheel rises behind the rain garden."></a><br><strong>Rain Channel</strong></td>
+<td width="33%" valign="top" align="center" dir="ltr"><a href="gallery/lilies-night.webp"><img src="gallery/lilies-night.webp" width="100%" alt="Moonlight reaches the pool below the arches."></a><br><strong>Star Pool</strong></td>
+</tr>
+</table>
+
+<p dir="ltr">At the first title option, press <kbd>↑</kbd> and confirm. On touch, tap the illustration to turn the page and choose Garden of Lilies. <a href="https://sayod111.com/the-violet-memory#lilies">Watch Lily raise the bridge · 7 seconds, silent</a></p>
+
+<a name="controls"></a>
+
+<h2 dir="ltr">Controls</h2>
+
+<p dir="ltr">These are Laven’s default controls during the adventure. On a phone, rotate to landscape for a wider view.</p>
+
+<table dir="ltr">
+<tr><th>Action</th><th>Keyboard</th><th>Touch</th><th>Gamepad</th></tr>
+<tr><td dir="ltr">Move and run</td><td dir="ltr">Arrows · hold Shift</td><td dir="ltr">Arrows · »</td><td dir="ltr">Left stick or D-pad</td></tr>
+<tr><td dir="ltr">Jump</td><td dir="ltr">Z</td><td dir="ltr">⤴</td><td dir="ltr">Bottom face button</td></tr>
+<tr><td dir="ltr">Flower pulse</td><td dir="ltr">X</td><td dir="ltr">◆</td><td dir="ltr">Right face button</td></tr>
+<tr><td dir="ltr">Signal</td><td dir="ltr">A</td><td dir="ltr">✦</td><td dir="ltr">Press left stick</td></tr>
+<tr><td dir="ltr">Heal</td><td dir="ltr">B</td><td dir="ltr">♥</td><td dir="ltr">Press right stick</td></tr>
+<tr><td dir="ltr">Confirm</td><td dir="ltr">Enter</td><td dir="ltr">▶</td><td dir="ltr">Start</td></tr>
+<tr><td dir="ltr">Pause</td><td dir="ltr">Esc</td><td dir="ltr">Ⅱ</td><td dir="ltr">Back</td></tr>
+</table>
+
+<p dir="ltr"><strong>Title screen.</strong> Press <kbd>A</kbd> for Arabic or English, <kbd>V</kbd> for 8-bit or 16-bit artwork and <kbd>M</kbd> to toggle sound. On touch, tap the bit count or the musical note. Adjust volume, motion, flashes, touch controls and gamepad assignments in Settings.</p>
+
+<p dir="ltr"><strong>Atlas.</strong> Press <kbd>A</kbd> to choose Story (8 hearts), Classic (5) or Expert (3). Press <kbd>T</kbd> for the compass, <kbd>K</kbd> for the keepsake book or <kbd>N</kbd> to return to your save or next act. During a stage, press <kbd>Esc</kbd> then <kbd>X</kbd> to leave.</p>
+
+<p dir="ltr">Phone and gamepad checks used simulation. Touch, audio and resume behaviour may vary on your device. <a href="https://sayod111.com/the-violet-memory#guide">Open the player guide</a></p>
+
+<a name="saves"></a>
+
+<h2 dir="ltr">Saves</h2>
+
+<p dir="ltr">The game saves on this site in the browser you use. Press <kbd>B</kbd> on the title screen or tap the file line to switch between three slots.</p>
+
+<p dir="ltr">Before changing devices or clearing site data, export a backup from the upper-right menu. Import into an empty game profile only. Browsers, sites and local files do not share saves. If saving fails, keep the page open, export a copy and check storage permissions.</p>
+
+<hr>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><strong>▶ Play in English</strong></a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play"><strong>العب بالعربية ◀</strong></a></p>
+
+<p align="center" dir="ltr"><a href="ARABIC.md"><strong>الدليل الكامل بالعربية</strong></a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory">Official game page</a> &nbsp; · &nbsp; <a href="#top">Back to top</a></p>
+
+<p align="center" dir="ltr"><strong>Sayed Ali</strong> &nbsp; · &nbsp; SAYOD 111 Publishing &nbsp; · &nbsp; Kingdom of Bahrain</p>
+
+<p align="center" dir="ltr"><sub>© SAYOD 111 Publishing. All rights reserved.</sub></p>
