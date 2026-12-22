@@ -12,11 +12,11 @@
 
 <p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="لاڤين والمسافر المجهول على شاطئ الخليج تحت سماء بنفسجية"></a></p>
 
-<p align="center" dir="rtl"><strong>١٢ عالمًا &nbsp; · &nbsp; ٣٦ مرحلة &nbsp; · &nbsp; ١٢ حارسًا &nbsp; · &nbsp; ١٠٨ اكتشافات &nbsp; · &nbsp; ١٦٨ هدفًا</strong></p>
+<p align="center" dir="rtl"><strong>١٢ عالمًا في القصة &nbsp; · &nbsp; ٣٦ مرحلة &nbsp; · &nbsp; ١٢ حارسًا &nbsp; · &nbsp; ١٠٨ اكتشافات &nbsp; · &nbsp; ١٦٨ هدفًا</strong></p>
 
-<p align="center" dir="rtl">العب إصدار المتصفّح P25 مجانًا بالعربية أو الإنجليزية، من دون تثبيت.</p>
+<p align="center" dir="rtl">اكتشف عالمين إضافيين وستّ مراحل جديدة في <a href="#twin-forests">الغابتين</a>. العب مجانًا بالعربية أو الإنجليزية.</p>
 
-<p align="center" dir="rtl"><a href="#story">الحكاية</a> &nbsp; · &nbsp; <a href="#worlds">العوالم</a> &nbsp; · &nbsp; <a href="#modes">الأطوار</a> &nbsp; · &nbsp; <a href="#arcade">أفلام الأركيد</a> &nbsp; · &nbsp; <a href="#garden">روضة الزنبق</a> &nbsp; · &nbsp; <a href="#controls">التحكّم</a> &nbsp; · &nbsp; <a href="#saves">الحفظ</a></p>
+<p align="center" dir="rtl"><a href="#story">الحكاية</a> &nbsp; · &nbsp; <a href="#worlds">العوالم</a> &nbsp; · &nbsp; <a href="#twin-forests">الغابتان</a> &nbsp; · &nbsp; <a href="#modes">الأطوار</a> &nbsp; · &nbsp; <a href="#arcade">أفلام الأركيد</a> &nbsp; · &nbsp; <a href="#garden">روضة الزنبق</a> &nbsp; · &nbsp; <a href="#controls">التحكّم</a> &nbsp; · &nbsp; <a href="#saves">الحفظ</a></p>
 
 <a name="story"></a>
 
@@ -65,11 +65,39 @@
 
 <p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory#worlds">تصفّح أطلس اللعبة</a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play">افتح اللعبة</a></p>
 
+<a name="twin-forests"></a>
+
+<h2 dir="rtl">الغابتان · العالمان ١٣ و١٤</h2>
+
+<p dir="rtl">في غابةٍ تفتح لك نبضةٌ طريقًا، وفي الأخرى لا يظهر الدرب إلّا حين تسكن. اختر <strong>غابات ١٣ و١٤</strong> من خريطة المغامرة أو اضغط <kbd>W</kbd> هناك. يمكنك أيضًا الدخول من <strong>الغابات البنفسجية</strong> في شاشة البداية.</p>
+
+<h3 dir="rtl">غابة العهود</h3>
+
+<p dir="rtl">اقترب من الزهرة وأرسل نبضة بزر <kbd>X</kbd> أو ◆. حين تنبسط الجذور، اقفز مرتين لبلوغ الدرب العلوي.</p>
+
+<table><tr>
+<td width="33%" align="center" valign="top" dir="rtl"><a href="gallery/woods-13-1-ar.png"><img src="gallery/woods-13-1-ar.png" width="100%" alt="غابة العهود · عقدة من نور"></a><br><strong>عقدة من نور</strong></td>
+<td width="33%" align="center" valign="top" dir="rtl"><a href="gallery/woods-13-2-ar.png"><img src="gallery/woods-13-2-ar.png" width="100%" alt="غابة العهود · سلالم الوستارية"></a><br><strong>سلالم الوستارية</strong></td>
+<td width="33%" align="center" valign="top" dir="rtl"><a href="gallery/woods-13-3-ar.png"><img src="gallery/woods-13-3-ar.png" width="100%" alt="غابة العهود · شجرة الوعد"></a><br><strong>شجرة الوعد</strong></td>
+</tr></table>
+
+<h3 dir="rtl">غابة المدّ الزجاجي</h3>
+
+<p dir="rtl">قف على الصدفة وارفع إصبعك عن أزرار الحركة. حين يكتمل ضوؤها، اتبع الطائر الأبيض واعبر الماء.</p>
+
+<table><tr>
+<td width="33%" align="center" valign="top" dir="rtl"><a href="gallery/woods-14-1-ar.png"><img src="gallery/woods-14-1-ar.png" width="100%" alt="غابة المدّ الزجاجي · صدفة عند الجزر"></a><br><strong>صدفة عند الجزر</strong></td>
+<td width="33%" align="center" valign="top" dir="rtl"><a href="gallery/woods-14-2-ar.png"><img src="gallery/woods-14-2-ar.png" width="100%" alt="غابة المدّ الزجاجي · برج الأجراس الغارق"></a><br><strong>برج الأجراس الغارق</strong></td>
+<td width="33%" align="center" valign="top" dir="rtl"><a href="gallery/woods-14-3-ar.png"><img src="gallery/woods-14-3-ar.png" width="100%" alt="غابة المدّ الزجاجي · ملتقى النهرين"></a><br><strong>ملتقى النهرين</strong></td>
+</tr></table>
+
+<p dir="rtl">أضئ الأختام الثلاثة في كل مرحلة لفتح المخرج. جمع الجواهر الـ١٨ اختياري. عند الخروج تُحفظ جواهر المرحلة في الخانة الحالية بسجلّ منفصل عن القصة إذا سمح المتصفّح بالتخزين. اختر ✦ للعودة إلى الممرات الستة الأصلية.</p>
+
 <a name="modes"></a>
 
 <h2 dir="rtl">الأطوار</h2>
 
-<p dir="rtl">تجد هذه الأطوار الستّة في شاشة عنوان إصدار <strong>P25</strong>.</p>
+<p dir="rtl">تجد هذه الأطوار الستّة في شاشة البداية.</p>
 
 <table dir="rtl">
 <tr>
@@ -81,7 +109,7 @@
 <td width="50%" valign="top" align="center" dir="rtl"><a href="gallery/tundra-ar.webp"><img src="gallery/tundra-ar.webp" width="100%" alt="المسافر يقفز بين قنديلين."></a><br><strong>البقاء في الغابة</strong><br>اخض التحدّي بالمسافر وحده. احمِ القنديلين أو اقرع أجراس العاصفة الثلاثة. اضغط <kbd>X</kbd> قبل الانطلاق لتتغيّر خريطة الغابة.</td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center" dir="rtl"><a href="gallery/woods-ar.webp"><img src="gallery/woods-ar.webp" width="100%" alt="لاڤين ونور مجنّح فوق شلّال."></a><br><strong>الغابات البنفسجية</strong><br>اجمع ثلاثة أنوار وابلغ البوابة. انحنِ في وجه الريح وأيقظ اليراعات بنبضة. تُحفظ اكتشافات الغابة في سجلّ مستقلّ.</td>
+<td width="50%" valign="top" align="center" dir="rtl"><a href="gallery/woods-ar.webp"><img src="gallery/woods-ar.webp" width="100%" alt="لاڤين ونور مجنّح فوق شلّال."></a><br><strong>الغابات البنفسجية</strong><br>اختر الغابتين الجديدتين أو اضغط ✦ للممرات الأصلية. في الممرات الأصلية اجمع ثلاثة أنوار وأيقظ اليراعات بنبضة.</td>
 <td width="50%" valign="top" align="center" dir="rtl"><a href="gallery/chronicle-ar.webp"><img src="gallery/chronicle-ar.webp" width="100%" alt="المسافر فوق قمم الأشجار عند الغروب."></a><br><strong>رحلات المسافر</strong><br>اكتشف الجانب الآخر من الحكاية في ستّ رحلات. اضغط مطوّلًا على <kbd>↑</kbd> أثناء الهبوط لتحلّق، ولوّح بالعصا بزر <kbd>S</kbd>.</td>
 </tr>
 </table>
@@ -94,7 +122,7 @@
 
 <h2 dir="rtl">أفلام الأركيد</h2>
 
-<p dir="rtl">شاهد جولتين مسجّلتين من <strong>P26</strong>. اختر صورة لفتح المقطع، ثم استخدم شريط المشاهد للانتقال إلى اللحظة التي تريدها. تفتح روابط اللعب في هذه الصفحة إصدار <strong>P25</strong>.</p>
+<p dir="rtl">اختر صورة لمشاهدة جولة أركيد مسجّلة، ثم اختر لحظة من شريط المشاهد. تنقلك أزرار اللعب إلى لعبة المتصفّح الموضّحة أعلاه.</p>
 
 <table dir="rtl">
 <tr>

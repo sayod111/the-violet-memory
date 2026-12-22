@@ -12,11 +12,11 @@
 
 <p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="Laven and the Unknown Traveler on the shore under a violet sky"></a></p>
 
-<p align="center" dir="ltr"><strong>12 worlds &nbsp; · &nbsp; 36 stages &nbsp; · &nbsp; 12 guardians &nbsp; · &nbsp; 108 discoveries &nbsp; · &nbsp; 168 objectives</strong></p>
+<p align="center" dir="ltr"><strong>12 story worlds &nbsp; · &nbsp; 36 stages &nbsp; · &nbsp; 12 guardians &nbsp; · &nbsp; 108 discoveries &nbsp; · &nbsp; 168 objectives</strong></p>
 
-<p align="center" dir="ltr">Play the free P25 browser edition in Arabic or English. No installation required.</p>
+<p align="center" dir="ltr">Explore two extra worlds and six new stages in <a href="#twin-forests">Twin Forests</a>. Play for free in Arabic or English.</p>
 
-<p align="center" dir="ltr"><a href="#story">Story</a> &nbsp; · &nbsp; <a href="#worlds">12 worlds</a> &nbsp; · &nbsp; <a href="#modes">Ways to play</a> &nbsp; · &nbsp; <a href="#arcade">Arcade films</a> &nbsp; · &nbsp; <a href="#garden">Garden of Lilies</a> &nbsp; · &nbsp; <a href="#controls">Controls</a> &nbsp; · &nbsp; <a href="#saves">Saves</a></p>
+<p align="center" dir="ltr"><a href="#story">Story</a> &nbsp; · &nbsp; <a href="#worlds">Story worlds</a> &nbsp; · &nbsp; <a href="#twin-forests">Twin Forests</a> &nbsp; · &nbsp; <a href="#modes">Ways to play</a> &nbsp; · &nbsp; <a href="#arcade">Arcade films</a> &nbsp; · &nbsp; <a href="#garden">Garden of Lilies</a> &nbsp; · &nbsp; <a href="#controls">Controls</a> &nbsp; · &nbsp; <a href="#saves">Saves</a></p>
 
 <a name="story"></a>
 
@@ -32,7 +32,7 @@
 
 <a name="worlds"></a>
 
-<h2 dir="ltr">12 worlds</h2>
+<h2 dir="ltr">12 story worlds</h2>
 
 <p dir="ltr">Look closely at what carries you across each world. In the archive, open books become stepping stones. In the terraces, sunflowers form a staircase. Select a scene to enlarge it.</p>
 
@@ -65,11 +65,39 @@
 
 <p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory#worlds">Explore the interactive atlas</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play">Open the game</a></p>
 
+<a name="twin-forests"></a>
+
+<h2 dir="ltr">Twin Forests · Worlds 13 and 14</h2>
+
+<p dir="ltr">In one forest, the path opens when you reach out. In the other, it opens when you stand still. Select <strong>Woods 13 + 14</strong> on the adventure map or press <kbd>W</kbd> there. You can also enter through <strong>Violet Woods</strong> on the title screen.</p>
+
+<h3 dir="ltr">The Vowwood</h3>
+
+<p dir="ltr">Stand by the flower and send a pulse with <kbd>X</kbd> or ◆. When the roots unfold, jump twice to reach the high path.</p>
+
+<table><tr>
+<td width="33%" align="center" valign="top" dir="ltr"><a href="gallery/woods-13-1-en.png"><img src="gallery/woods-13-1-en.png" width="100%" alt="The Vowwood · A Knot of Light"></a><br><strong>A Knot of Light</strong></td>
+<td width="33%" align="center" valign="top" dir="ltr"><a href="gallery/woods-13-2-en.png"><img src="gallery/woods-13-2-en.png" width="100%" alt="The Vowwood · Stairs of Wisteria"></a><br><strong>Stairs of Wisteria</strong></td>
+<td width="33%" align="center" valign="top" dir="ltr"><a href="gallery/woods-13-3-en.png"><img src="gallery/woods-13-3-en.png" width="100%" alt="The Vowwood · The Promise Tree"></a><br><strong>The Promise Tree</strong></td>
+</tr></table>
+
+<h3 dir="ltr">Glass Tide Forest</h3>
+
+<p dir="ltr">Let go of the movement controls on a shell. As its light fills, watch for the white bird and cross the water.</p>
+
+<table><tr>
+<td width="33%" align="center" valign="top" dir="ltr"><a href="gallery/woods-14-1-en.png"><img src="gallery/woods-14-1-en.png" width="100%" alt="Glass Tide Forest · A Shell at Low Tide"></a><br><strong>A Shell at Low Tide</strong></td>
+<td width="33%" align="center" valign="top" dir="ltr"><a href="gallery/woods-14-2-en.png"><img src="gallery/woods-14-2-en.png" width="100%" alt="Glass Tide Forest · The Sunken Belfry"></a><br><strong>The Sunken Belfry</strong></td>
+<td width="33%" align="center" valign="top" dir="ltr"><a href="gallery/woods-14-3-en.png"><img src="gallery/woods-14-3-en.png" width="100%" alt="Glass Tide Forest · Where Two Rivers Meet"></a><br><strong>Where Two Rivers Meet</strong></td>
+</tr></table>
+
+<p dir="ltr">Light three seals to open each exit. The 18 gems are optional. Finishing a trail records its gems in the current save slot, separately from the story, when the browser allows local storage. Choose ✦ to revisit the six original trails.</p>
+
 <a name="modes"></a>
 
 <h2 dir="ltr">Ways to play</h2>
 
-<p dir="ltr">All six routes below are available from the <strong>P25</strong> title screen.</p>
+<p dir="ltr">All six routes below are available from the title screen.</p>
 
 <table dir="ltr">
 <tr>
@@ -81,7 +109,7 @@
 <td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/tundra-en.webp"><img src="gallery/tundra-en.webp" width="100%" alt="The Traveler leaps between two lanterns."></a><br><strong>Forest Survival</strong><br>Travel alone with the staff. Protect two lamps or ring the three storm bells. Press <kbd>X</kbd> before setting out to change the forest layout.</td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/woods-en.webp"><img src="gallery/woods-en.webp" width="100%" alt="Laven and a winged light above a waterfall."></a><br><strong>Violet Woods</strong><br>Gather three lights and reach the gate. Crouch into the wind and wake the fireflies with a pulse. Forest discoveries have their own record.</td>
+<td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/woods-en.webp"><img src="gallery/woods-en.webp" width="100%" alt="Laven and a winged light above a waterfall."></a><br><strong>Violet Woods</strong><br>Choose the two new forests or select ✦ for the original trails. On the original trails, find three lights and wake the fireflies with a pulse.</td>
 <td width="50%" valign="top" align="center" dir="ltr"><a href="gallery/chronicle-en.webp"><img src="gallery/chronicle-en.webp" width="100%" alt="The Traveler glides across the treetops at sunset."></a><br><strong>The Traveler</strong><br>Walk six trails from the other side of the story. Hold <kbd>↑</kbd> as you fall to glide. Press <kbd>S</kbd> to swing the staff.</td>
 </tr>
 </table>
@@ -94,7 +122,7 @@
 
 <h2 dir="ltr">Arcade films</h2>
 
-<p dir="ltr">Watch two recorded runs from <strong>P26</strong>. Select a scene below to open its film, then use the timeline to jump to a moment. The play links on this page launch <strong>P25</strong>.</p>
+<p dir="ltr">Select a scene to watch a recorded arcade run. Use the timeline to jump to a moment. The play buttons open the browser game described above.</p>
 
 <table dir="ltr">
 <tr>
