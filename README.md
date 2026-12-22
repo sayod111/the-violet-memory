@@ -14,9 +14,22 @@
 
 <p align="center" dir="ltr"><strong>12 story worlds &nbsp; · &nbsp; 36 stages &nbsp; · &nbsp; 12 guardians &nbsp; · &nbsp; 108 discoveries &nbsp; · &nbsp; 168 objectives</strong></p>
 
-<p align="center" dir="ltr">Explore two extra worlds and six new stages in <a href="#twin-forests">Twin Forests</a>. Play for free in Arabic or English.</p>
+<p align="center" dir="ltr">Explore <a href="#mirage">Mirage Orchard</a> and the <a href="#twin-forests">Twin Forests</a>. Play for free in Arabic or English.</p>
 
 <p align="center" dir="ltr"><a href="#story">Story</a> &nbsp; · &nbsp; <a href="#worlds">Story worlds</a> &nbsp; · &nbsp; <a href="#twin-forests">Twin Forests</a> &nbsp; · &nbsp; <a href="#modes">Ways to play</a> &nbsp; · &nbsp; <a href="#arcade">Arcade films</a> &nbsp; · &nbsp; <a href="#garden">Garden of Lilies</a> &nbsp; · &nbsp; <a href="#controls">Controls</a> &nbsp; · &nbsp; <a href="#saves">Saves</a></p>
+
+<a name="mirage"></a>
+<h2 dir="ltr">Mirage Orchard · World 15</h2>
+
+<p dir="ltr">A staff has traced a river in the sand. Follow it through the palms, across the flooded grove and over the hanging canals. When Laven reaches the far side, walk the same road back as the silent Traveler.</p>
+
+<p align="center"><a href="https://sayod111.com/the-violet-memory#mirage"><img src="gallery/mirage-orchard.webp" width="100%" alt="Laven faces the Keeper of the Spring under the moon in Mirage Orchard."></a></p>
+
+<p dir="ltr"><strong>Start here.</strong> Select Mirage Orchard on the title screen or press <kbd>O</kbd> on the story map. Each crossing has three bells and four petals. The bells mark your checkpoints. To retrace a completed crossing, press <kbd>↑</kbd> on its card or tap Traveler. Hold <kbd>↑</kbd> to glide as you fall.</p>
+
+<p dir="ltr"><strong>The sword duel.</strong> Watch the blade. Pulse with <kbd>X</kbd> just before it reaches you. Close the gap and strike again while the seal is open. <a href="https://sayod111.com/the-violet-memory#mirage">Watch the 28-second trailer and explore five scenes</a>.</p>
+
+<p dir="ltr"><strong>Two Knocks.</strong> Choose the sixth entry under Play. Pick one of twelve patterns and answer each light as it enters the diamond. Use <kbd>Z</kbd> for Laven and <kbd>X</kbd> for the Traveler, or touch their side of the river.</p>
 
 <a name="story"></a>
 
@@ -28,7 +41,7 @@
 
 <p dir="ltr">The Matrix is erasing memories. In each stage, pick a sprig of lavender and press <kbd>A</kbd> near the Traveler to send its scent across the gap. Follow the answering light to a violet heart. The route changes with every stage.</p>
 
-<p dir="ltr"><strong>Your first crossing.</strong> Choose Adventure and press <kbd>Enter</kbd> to open the atlas. Press it again to begin. Try Story first. Two green petals show where you will land. Hold <kbd>Z</kbd> for a high jump, tap it again in the air and hold <kbd>S</kbd> as you fall to slow your descent.</p>
+<p dir="ltr"><strong>Your first crossing.</strong> Choose New adventure or Continue and press <kbd>Enter</kbd> to open the atlas. Press it again to begin. Try Story first. Two green petals show where you will land. Hold <kbd>Z</kbd> for a high jump, tap it again in the air and hold <kbd>S</kbd> as you fall to slow your descent.</p>
 
 <a name="worlds"></a>
 
@@ -153,7 +166,7 @@
 </tr>
 </table>
 
-<p dir="ltr">At the first title option, press <kbd>↑</kbd> and confirm. On touch, tap the illustration to turn the page and choose Garden of Lilies. <a href="https://sayod111.com/the-violet-memory#lilies">Watch Lily raise the bridge · 7 seconds, silent</a></p>
+<p dir="ltr">From the title screen, open More and select Garden of Lilies. <a href="https://sayod111.com/the-violet-memory#lilies">Watch Lily raise the bridge · 7 seconds, silent</a></p>
 
 <a name="controls"></a>
 

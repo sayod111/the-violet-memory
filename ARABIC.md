@@ -14,9 +14,22 @@
 
 <p align="center" dir="rtl"><strong>١٢ عالمًا في القصة &nbsp; · &nbsp; ٣٦ مرحلة &nbsp; · &nbsp; ١٢ حارسًا &nbsp; · &nbsp; ١٠٨ اكتشافات &nbsp; · &nbsp; ١٦٨ هدفًا</strong></p>
 
-<p align="center" dir="rtl">اكتشف عالمين إضافيين وستّ مراحل جديدة في <a href="#twin-forests">الغابتين</a>. العب مجانًا بالعربية أو الإنجليزية.</p>
+<p align="center" dir="rtl">اكتشف <a href="#mirage">بستان السراب</a> و<a href="#twin-forests">الغابتين</a>. العب مجانًا بالعربية أو الإنجليزية.</p>
 
 <p align="center" dir="rtl"><a href="#story">الحكاية</a> &nbsp; · &nbsp; <a href="#worlds">العوالم</a> &nbsp; · &nbsp; <a href="#twin-forests">الغابتان</a> &nbsp; · &nbsp; <a href="#modes">الأطوار</a> &nbsp; · &nbsp; <a href="#arcade">أفلام الأركيد</a> &nbsp; · &nbsp; <a href="#garden">روضة الزنبق</a> &nbsp; · &nbsp; <a href="#controls">التحكّم</a> &nbsp; · &nbsp; <a href="#saves">الحفظ</a></p>
+
+<a name="mirage"></a>
+<h2 dir="rtl">بستان السراب · العالم الخامس عشر</h2>
+
+<p dir="rtl">رسم أحدهم نهرًا بطرف عصاه في الرمل. اتبع أثره بين النخيل، واعبر الغابة الغارقة والسواقي المعلّقة. وحين تصل لاڤين إلى الضفّة الأخرى، عُد على خطاها بشخصية المسافر الصامت.</p>
+
+<p align="center"><a href="https://sayod111.com/ar/the-violet-memory#mirage"><img src="gallery/mirage-orchard.webp" width="100%" alt="لاڤين تواجه سادن النبع تحت ضوء القمر في بستان السراب."></a></p>
+
+<p dir="rtl"><strong>بداية الدرب.</strong> اختر بستان السراب من شاشة العنوان أو اضغط <kbd>O</kbd> على خريطة القصة. في كل درب ثلاثة أجراس وأربع بتلات. كل جرس يضيء يصبح نقطة عودة. اختر دربًا أكملته واضغط <kbd>↑</kbd> أو المس «المسافر» لتعبره في الاتجاه المعاكس. اضغط مطوّلًا على <kbd>↑</kbd> وأنت تهبط لتحلّق بالعباءة.</p>
+
+<p dir="rtl"><strong>مبارزة السيف.</strong> راقب النصل. أطلق نبضة بالضغط على <kbd>X</kbd> قبل أن يصيبك بلحظة. اقترب واضرب مرّة أخرى والختم مكشوف. <a href="https://sayod111.com/ar/the-violet-memory#mirage">شاهد الإعلان في ٢٨ ثانية واستكشف خمسة مشاهد</a>.</p>
+
+<p dir="rtl"><strong>طرقتان.</strong> اختر آخر سطر في قائمة «اللعب». اختر واحدًا من اثني عشر إيقاعًا. حين تدخل نقطة الضوء في المعيّن، أجب بالضغط على <kbd>Z</kbd> للاڤين أو <kbd>X</kbd> للمسافر، أو المس الضفّة التي أضاءت.</p>
 
 <a name="story"></a>
 
@@ -153,7 +166,7 @@
 </tr>
 </table>
 
-<p dir="rtl">عند الخيار الأوّل في شاشة العنوان، اضغط <kbd>↑</kbd> ثم أكّد. على شاشة اللمس، المس الرسم للانتقال إلى الصفحة التالية واختر روضة الزنبق. <a href="https://sayod111.com/ar/the-violet-memory#lilies">شاهد ليلي ترفع الجسر · ٧ ثوانٍ بلا صوت</a></p>
+<p dir="rtl">من شاشة العنوان افتح «المزيد» واختر «روضة الزنبق». <a href="https://sayod111.com/ar/the-violet-memory#lilies">شاهد ليلي ترفع الجسر · ٧ ثوانٍ بلا صوت</a></p>
 
 <a name="controls"></a>
 
