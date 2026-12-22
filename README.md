@@ -8,6 +8,8 @@
 
 <p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><strong>▶ Play in English</strong></a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play"><strong>العب بالعربية ◀</strong></a></p>
 
+<p align="center" dir="ltr"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ Download the game for offline play (ZIP · English &amp; العربية)</strong></a><br>Extract the entire ZIP, then open <code>English.html</code> for English or <code>index.html</code> for Arabic.</p>
+
 <p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="Laven and the Unknown Traveler on the shore under a violet sky"></a></p>
 
 <p align="center" dir="ltr"><strong>12 worlds &nbsp; · &nbsp; 36 stages &nbsp; · &nbsp; 12 guardians &nbsp; · &nbsp; 108 discoveries &nbsp; · &nbsp; 168 objectives</strong></p>

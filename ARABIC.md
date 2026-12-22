@@ -8,6 +8,8 @@
 
 <p align="center" dir="rtl"><a href="https://sayod111.com/the-violet-memory/play"><strong>▶ Play in English</strong></a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play"><strong>العب بالعربية ◀</strong></a></p>
 
+<p align="center" dir="rtl"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ حمّل اللعبة بالعربية والإنجليزية للعب دون إنترنت (ZIP)</strong></a><br>فكّ ضغط الملف كاملًا، ثم افتح <code>index.html</code> للعربية أو <code>English.html</code> للإنجليزية.</p>
+
 <p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="لاڤين والمسافر المجهول على شاطئ الخليج تحت سماء بنفسجية"></a></p>
 
 <p align="center" dir="rtl"><strong>١٢ عالمًا &nbsp; · &nbsp; ٣٦ مرحلة &nbsp; · &nbsp; ١٢ حارسًا &nbsp; · &nbsp; ١٠٨ اكتشافات &nbsp; · &nbsp; ١٦٨ هدفًا</strong></p>
