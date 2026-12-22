@@ -18,6 +18,15 @@
 
 <p align="center" dir="ltr"><a href="#story">Story</a> &nbsp; · &nbsp; <a href="#worlds">Story worlds</a> &nbsp; · &nbsp; <a href="#twin-forests">Twin Forests</a> &nbsp; · &nbsp; <a href="#modes">Ways to play</a> &nbsp; · &nbsp; <a href="#arcade">Arcade films</a> &nbsp; · &nbsp; <a href="#garden">Garden of Lilies</a> &nbsp; · &nbsp; <a href="#controls">Controls</a> &nbsp; · &nbsp; <a href="#saves">Saves</a></p>
 
+<a name="lavender"></a>
+<h2 dir="ltr">Laven, Princess of Lavender</h2>
+
+<p dir="ltr">She used to jump to reach the lavender. The Traveler would bend the stem down for her. She grew tall enough to reach it on her own. Why does she still jump?</p>
+
+<p dir="ltr">In the first grove, stand still somewhere safe for a couple of seconds. Watch Laven’s hand and listen for an answer in the trees. Remember the melody when you leave.</p>
+
+<p dir="ltr"><strong>The second jump.</strong> Press <kbd>Z</kbd> again in midair to scatter lavender. Hold <kbd>S</kbd> as you fall, then reverse direction to brake. Six buds fade as your glide runs out. A red thread and an exclamation mark on the sprig warn you of a drop.</p>
+
 <a name="mirage"></a>
 <h2 dir="ltr">Mirage Orchard · World 15</h2>
 
