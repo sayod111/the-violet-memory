@@ -10,25 +10,31 @@
 
 <p align="center" dir="rtl"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ حمّل اللعبة بالعربية والإنجليزية للعب دون إنترنت (ZIP)</strong></a><br>فكّ ضغط الملف كاملًا، ثم افتح <code>index.html</code> للعربية أو <code>English.html</code> للإنجليزية.</p>
 
-<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="لاڤين والمسافر المجهول على شاطئ الخليج تحت سماء بنفسجية"></a></p>
+<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play"><img src="gallery/illustrations/distance-1774.webp" alt="تُرسل لاڤين غصن لافندر فوق الماء. وعلى الضفّة البعيدة ينتظر المسافر المجهول بفانوسه." width="100%"></a></p>
+
+<p align="center" dir="rtl"><em>لم ينطق المسافر بكلمة. لكنّ لاڤين وجدت على جسرٍ بعيد عن بيتها عقدةً لم يعرف كيف يربطها سواهما.</em></p>
 
 <h2 align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=night#night">أطلس الليل · P27</a></h2>
 
-<p align="center" dir="rtl">ستّ نجوم تقودك إلى رسالة. أكمل مرحلة من رحلة لاڤين، وأنهِ صعودًا بالبالون، واعبر الحلقات الاثنتي عشرة فوق المنامة، وأضئ ثلاثة فوانيس مع المسافر، ثم أكمل حكايتي لاڤين. تتحرّك لاڤين وتقفز وتنزلق على الشاطئ وعند الهرم بنفس تحكّم المراحل الأصلية.</p>
+<p align="center" dir="rtl">صبّ الشاي في كوبين. وحين ظهرت النجوم، كان أحدهما قد برد. اتبع أثر لاڤين والمسافر المجهول. أضئ النجوم الست لتقرأ الرسالة.</p>
 
-<p align="center" dir="rtl">من شاشة البداية افتح <strong>☰ ثم أطلس الليل</strong> أو اضغط <kbd>G</kbd>. المس نجمة ثم «العب»، أو استخدم الأسهم وزرّ الإدخال. بعد إضاءة النجوم الست اضغط على الرسالة أو على <kbd>A</kbd>.</p>
+<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=night#night"><img src="gallery/illustrations/lantern-1256.webp" alt="يتأمل المسافر غصن اللافندر على ضوء فانوسه. يتصاعد البخار من كوب واحد فقط من الكوبين." width="78%"></a></p>
 
-<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=night#night"><img src="gallery/p27/night.png" width="48%" alt="أطلس الليل"></a> &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=saidon#saidon"><img src="gallery/p27/saidon.jpg" width="48%" alt="حلّق مع سيدون"></a></p>
+<p align="center" dir="rtl">من شاشة البداية اختر <strong>☰ ثم أطلس الليل</strong> أو اضغط <kbd>G</kbd>. اختر نجمة ثم اضغط «العب» أو زر الإدخال.</p>
 
-<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=night#night">أطلس الليل</a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=saidon#saidon">حلّق مع سيدون</a></p>
+<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=shore#shore"><img src="gallery/illustrations/shore85.webp" alt="تقفز لاڤين فوق الميناء والمسافر ينتظر عند الماء." width="32%"></a> <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pearl#pearl"><img src="gallery/illustrations/fort.webp" alt="المسافر يشعل فانوسًا عند قلعة البحرين." width="32%"></a> <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pyramid#pyramid"><img src="gallery/illustrations/pyramid237.webp" alt="لاڤين تقفز بين زهور دوّار الشمس عند الأهرامات وقت الغروب." width="32%"></a></p>
 
-<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=bahrain#bahrain"><img src="gallery/p27/bahrain.jpg" width="48%" alt="ليلة في المنامة"></a> &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pearl#pearl"><img src="gallery/p27/pearl.jpg" width="48%" alt="درب اللؤلؤ"></a></p>
+<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=shore#shore">طرقتان على الماء</a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pearl#pearl">درب اللؤلؤ</a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pyramid#pyramid">هرم ما لم يُكتب</a></p>
 
-<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=bahrain#bahrain">ليلة في المنامة</a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pearl#pearl">درب اللؤلؤ</a></p>
+<p align="center" dir="rtl">تقفز لاڤين وتنزلق على الشاطئ وعند الهرم بنفس تحكّم المراحل الأصلية.</p>
 
-<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=shore#shore"><img src="gallery/p27/shore.png" width="48%" alt="طرقتان على الماء"></a> &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pyramid#pyramid"><img src="gallery/p27/pyramid.png" width="48%" alt="هرم ما لم يُكتب"></a></p>
+<h3 align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=saidon#saidon">الأركيد · بالون سيدون الأحمر</a></h3>
 
-<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=shore#shore">طرقتان على الماء</a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=pyramid#pyramid">هرم ما لم يُكتب</a></p>
+<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=saidon#saidon"><img src="gallery/illustrations/rainwood-840.webp" alt="يحلّق سيدون فوق الشلّالات في غابة المطر." width="47%"></a></p>
+
+<p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play?p27=saidon#saidon">الصعود بالبالون</a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play?p27=bahrain#bahrain">الطيران فوق المنامة</a></p>
+
+<p align="center" dir="rtl">أكمل مرحلة من المغامرة وحكايتي لاڤين، وأضئ فوانيس درب اللؤلؤ الثلاثة، وأنهِ صعودًا بالبالون واعبر حلقات الطيران الاثنتي عشرة. بعد إضاءة النجوم الست، المس الرسالة أو اضغط <kbd>A</kbd>.</p>
 
 <p align="center" dir="rtl">استخدم المتصفح وملف الحفظ نفسيهما لجمع النجوم. تبقى نتائج الأركيد واختيارات الحكايات على جهازك عند تصدير حفظ المغامرة.</p>
 

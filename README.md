@@ -10,25 +10,31 @@
 
 <p align="center" dir="ltr"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ Download the game for offline play (ZIP · English &amp; العربية)</strong></a><br>Extract the entire ZIP, then open <code>English.html</code> for English or <code>index.html</code> for Arabic.</p>
 
-<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="Laven and the Unknown Traveler on the shore under a violet sky"></a></p>
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><img src="gallery/illustrations/distance-1774.webp" alt="Laven lets a sprig of lavender drift across the water. The Unknown Traveler waits with his lantern on the distant shore." width="100%"></a></p>
+
+<p align="center" dir="ltr"><em>He never says a word. But on a bridge far from home, Laven finds a knot only the two of them knew how to tie.</em></p>
 
 <h2 align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night">Night Atlas · P27</a></h2>
 
-<p align="center" dir="ltr">Six stars lead to a letter. Complete a stage in Laven’s journey, finish a balloon climb, pass all twelve rings over Manama, light three lanterns with the Traveler and finish both of Laven’s new stories. The shore and pyramid use the original movement, jump and glide controls.</p>
+<p align="center" dir="ltr">He poured two cups of tea. By the time the stars came out, only one was still warm. Follow Laven and the Unknown Traveler. Light all six stars to open a letter.</p>
 
-<p align="center" dir="ltr">At the title screen, open <strong>☰ → Night Atlas</strong> or press <kbd>G</kbd>. Pick a star and tap Play, or use the arrow keys and Enter. Once all six shine, tap the letter or press <kbd>A</kbd>.</p>
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night"><img src="gallery/illustrations/lantern-1256.webp" alt="The Traveler holds a lavender sprig beside his lantern. Only one of the two cups is still warm." width="78%"></a></p>
 
-<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night"><img src="gallery/p27/night.png" width="48%" alt="Night Atlas"></a> &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=saidon#saidon"><img src="gallery/p27/saidon.jpg" width="48%" alt="Climb with Saidon"></a></p>
+<p align="center" dir="ltr">At the title screen open <strong>☰ → Night Atlas</strong> or press <kbd>G</kbd>. Pick a star, then tap Play or press Enter.</p>
 
-<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night">Night Atlas</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=saidon#saidon">Climb with Saidon</a></p>
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=shore#shore"><img src="gallery/illustrations/shore85.webp" alt="Laven leaps over the harbor as the Traveler waits by the water." width="32%"></a> <a href="https://sayod111.com/the-violet-memory/play?p27=pearl#pearl"><img src="gallery/illustrations/fort.webp" alt="The Traveler lights a lantern at Bahrain Fort." width="32%"></a> <a href="https://sayod111.com/the-violet-memory/play?p27=pyramid#pyramid"><img src="gallery/illustrations/pyramid237.webp" alt="Laven jumps among sunflowers at sunset beneath the pyramids." width="32%"></a></p>
 
-<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=bahrain#bahrain"><img src="gallery/p27/bahrain.jpg" width="48%" alt="Manama after dark"></a> &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pearl#pearl"><img src="gallery/p27/pearl.jpg" width="48%" alt="The Pearl Road"></a></p>
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=shore#shore">Two knocks on the water</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pearl#pearl">The Pearl Road</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pyramid#pyramid">The unwritten pyramid</a></p>
 
-<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=bahrain#bahrain">Manama after dark</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pearl#pearl">The Pearl Road</a></p>
+<p align="center" dir="ltr">Laven jumps and glides with the original controls on the shore and at the pyramid.</p>
 
-<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=shore#shore"><img src="gallery/p27/shore.png" width="48%" alt="Two knocks on the water"></a> &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pyramid#pyramid"><img src="gallery/p27/pyramid.png" width="48%" alt="The unwritten pyramid"></a></p>
+<h3 align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=saidon#saidon">Arcade · Saidon’s red balloon</a></h3>
 
-<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=shore#shore">Two knocks on the water</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pyramid#pyramid">The unwritten pyramid</a></p>
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=saidon#saidon"><img src="gallery/illustrations/rainwood-840.webp" alt="Saidon floats above the falls in Rainwood Bells." width="47%"></a></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=saidon#saidon">Balloon climb</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=bahrain#bahrain">Flight over Manama</a></p>
+
+<p align="center" dir="ltr">Finish one campaign stage, both of Laven’s new stories, the three lanterns on the Pearl Road, one balloon climb and all twelve flight rings. At six stars, tap the letter or press <kbd>A</kbd>.</p>
 
 <p align="center" dir="ltr">Use the same browser and save slot for all six stars. The campaign export leaves arcade records and story choices on this device.</p>
 
