@@ -12,6 +12,26 @@
 
 <p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><img src="gallery/cover.png" width="100%" alt="Laven and the Unknown Traveler on the shore under a violet sky"></a></p>
 
+<h2 align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night">Night Atlas · P27</a></h2>
+
+<p align="center" dir="ltr">Six stars lead to a letter. Complete a stage in Laven’s journey, finish a balloon climb, pass all twelve rings over Manama, light three lanterns with the Traveler and finish both of Laven’s new stories. The shore and pyramid use the original movement, jump and glide controls.</p>
+
+<p align="center" dir="ltr">At the title screen, open <strong>☰ → Night Atlas</strong> or press <kbd>G</kbd>. Pick a star and tap Play, or use the arrow keys and Enter. Once all six shine, tap the letter or press <kbd>A</kbd>.</p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night"><img src="gallery/p27/night.png" width="48%" alt="Night Atlas"></a> &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=saidon#saidon"><img src="gallery/p27/saidon.jpg" width="48%" alt="Climb with Saidon"></a></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night">Night Atlas</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=saidon#saidon">Climb with Saidon</a></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=bahrain#bahrain"><img src="gallery/p27/bahrain.jpg" width="48%" alt="Manama after dark"></a> &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pearl#pearl"><img src="gallery/p27/pearl.jpg" width="48%" alt="The Pearl Road"></a></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=bahrain#bahrain">Manama after dark</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pearl#pearl">The Pearl Road</a></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=shore#shore"><img src="gallery/p27/shore.png" width="48%" alt="Two knocks on the water"></a> &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pyramid#pyramid"><img src="gallery/p27/pyramid.png" width="48%" alt="The unwritten pyramid"></a></p>
+
+<p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=shore#shore">Two knocks on the water</a> &nbsp; · &nbsp; <a href="https://sayod111.com/the-violet-memory/play?p27=pyramid#pyramid">The unwritten pyramid</a></p>
+
+<p align="center" dir="ltr">Use the same browser and save slot for all six stars. The campaign export leaves arcade records and story choices on this device.</p>
+
 <p align="center" dir="ltr"><strong>12 story worlds &nbsp; · &nbsp; 36 stages &nbsp; · &nbsp; 12 guardians &nbsp; · &nbsp; 108 discoveries &nbsp; · &nbsp; 168 objectives</strong></p>
 
 <p align="center" dir="ltr">Explore <a href="#mirage">Mirage Orchard</a> and the <a href="#twin-forests">Twin Forests</a>. Play for free in Arabic or English.</p>
