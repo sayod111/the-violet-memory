@@ -8,7 +8,11 @@
 
 <p align="center" dir="rtl"><a href="https://sayod111.com/the-violet-memory/play"><strong>▶ Play in English</strong></a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play"><strong>العب بالعربية ◀</strong></a></p>
 
-<p align="center" dir="rtl"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ حمّل اللعبة بالعربية والإنجليزية للعب دون إنترنت (ZIP)</strong></a><br>فكّ ضغط الملف كاملًا، ثم افتح <code>index.html</code> للعربية أو <code>English.html</code> للإنجليزية.</p>
+<p align="center" dir="rtl"><a href="https://github.com/sayod111/the-violet-memory/releases/download/p28.0.0/The-Violet-Memory.apk"><strong>↓ تحميل نسخة أندرويد التجريبية (APK، ٣٫٨ م.ب.)</strong></a><br>تعمل دون إنترنت على أندرويد ٨ أو أحدث مع إصدار محدّث من Android System WebView. افتح ملف APK مباشرة.</p>
+
+<p align="center" dir="rtl">العب باللمس أو بيد تحكّم يتعرّف عليها أندرويد عبر البلوتوث أو USB. اضغط <kbd>Start</kbd> للبدء، وتحرّك بالأسهم أو العصا اليسرى، وللقفز اضغط الزرّ السفلي من مجموعة الأزرار اليمنى (<kbd>A</kbd> أو <kbd>×</kbd>). صدّر تقدّمك في المغامرة قبل التحديث.</p>
+
+<p align="center" dir="rtl"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ تحميل نسخة الكمبيوتر بالعربية والإنجليزية (ZIP)</strong></a><br>فكّ ضغط الملف كاملًا، ثم افتح <code>index.html</code> للعربية أو <code>English.html</code> للإنجليزية.</p>
 
 <p align="center" dir="rtl"><a href="https://sayod111.com/ar/the-violet-memory/play"><img src="gallery/illustrations/distance-1774.webp" alt="تُرسل لاڤين غصن لافندر فوق الماء. وعلى الضفّة البعيدة ينتظر المسافر المجهول بفانوسه." width="100%"></a></p>
 

@@ -8,7 +8,11 @@
 
 <p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><strong>▶ Play in English</strong></a> &nbsp; · &nbsp; <a href="https://sayod111.com/ar/the-violet-memory/play"><strong>العب بالعربية ◀</strong></a></p>
 
-<p align="center" dir="ltr"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ Download the game for offline play (ZIP · English &amp; العربية)</strong></a><br>Extract the entire ZIP, then open <code>English.html</code> for English or <code>index.html</code> for Arabic.</p>
+<p align="center" dir="ltr"><a href="https://github.com/sayod111/the-violet-memory/releases/download/p28.0.0/The-Violet-Memory.apk"><strong>↓ Download the Android preview (APK, 3.8 MB)</strong></a><br>Open the APK directly to install. Play offline on Android 8 or later with an up-to-date Android System WebView.</p>
+
+<p align="center" dir="ltr">Use touch or a Bluetooth or USB gamepad recognized by Android. Press <kbd>Start</kbd> to begin, move with the D-pad or left stick and jump with the bottom face button (<kbd>A</kbd> or <kbd>×</kbd>). Export your adventure save before updating.</p>
+
+<p align="center" dir="ltr"><a href="https://github.com/sayod111/the-violet-memory/releases/latest/download/The-Violet-Memory.zip"><strong>↓ Download for desktop (ZIP · English &amp; العربية)</strong></a><br>Extract the entire ZIP, then open <code>English.html</code> for English or <code>index.html</code> for Arabic.</p>
 
 <p align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play"><img src="gallery/illustrations/distance-1774.webp" alt="Laven lets a sprig of lavender drift across the water. The Unknown Traveler waits with his lantern on the distant shore." width="100%"></a></p>
 
