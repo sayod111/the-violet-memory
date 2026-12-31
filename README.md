@@ -14,6 +14,14 @@
 
 <p align="center" dir="ltr"><em>He never says a word. But on a bridge far from home, Laven finds a knot only the two of them knew how to tie.</em></p>
 
+<h2 align="center" dir="ltr">Letters of Light · P28</h2>
+
+<p align="center" dir="ltr"><em>I left a lamp in the grove.</em></p>
+
+<p align="center" dir="ltr">A gold lantern waits in each of the 36 main story stages. Touch one to uncover a line, then open <strong>Letters of Light</strong> in the game menu. Find all three in a world to finish the letter and earn a temporary shield.</p>
+
+<p align="center" dir="ltr"><small>Your browser saves lanterns for the active slot. The campaign export does not include them.</small></p>
+
 <h2 align="center" dir="ltr"><a href="https://sayod111.com/the-violet-memory/play?p27=night#night">Night Atlas · P27</a></h2>
 
 <p align="center" dir="ltr">He poured two cups of tea. By the time the stars came out, only one was still warm. Follow Laven and the Unknown Traveler. Light all six stars to open a letter.</p>
